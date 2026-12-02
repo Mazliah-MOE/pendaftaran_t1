@@ -1,0 +1,6 @@
+{
+  "name": "Pendaftaran Tingkatan 1 SMK Kota Marudu 2027",
+  "description": "Sistem Pendaftaran Dalam Talian, Semakan Slip Pengesahan dan Analisis Kutipan Murid Tingkatan 1 SMK Kota Marudu Tahun 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
